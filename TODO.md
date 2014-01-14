@@ -6,10 +6,6 @@
 **High priority**
 * Subcription of service (days of use for users)
 * Full english translation
-* userdel check user dir exists
-* userdel => user == user to delete => fail
-* Order by date/alpha
-* delete, go through db, if !fs.exists => remove => remove inotify dependency
 
 **Low priority**
 * RTC Implementation for API connection
