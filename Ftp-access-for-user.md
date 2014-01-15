@@ -1,6 +1,6 @@
 ## Installer proftpd:
 
-apt-get install proftpd
+apt-get install proftpd proftpd-mysql
 
 ## Configuration
 
