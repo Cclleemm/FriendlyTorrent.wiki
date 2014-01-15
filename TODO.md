@@ -11,6 +11,7 @@
 * RTC Implementation for API connection
 * Magnets
 * Streaming on the platform
+* FTP access for user
 
 **Done** 
 * <strike>Manual installation help on github</strike>
