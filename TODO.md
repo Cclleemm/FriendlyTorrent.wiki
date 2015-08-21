@@ -5,11 +5,12 @@
 
 **High priority**
 * Subcription of service (days of use for users)
-* Full english translation
+* ~~Full english translation~~
 
 **Low priority**
 * RTC Implementation for API connection
 * Magnets
+* Quota for users
 * Streaming on the platform
 * [[FTP access for user]]
 
