@@ -12,7 +12,7 @@
 * Magnets
 * Quota for users
 * Streaming on the platform
-* Transmission customization : folders, ip... (https://github.com/Cclleemm/FriendlyTorrent/issues/9#issuecomment-140055114)
+* [Transmission customization : folders, ip...](https://github.com/Cclleemm/FriendlyTorrent/issues/9#issuecomment-140055114)
 * [[FTP access for user]]
 
 **Done** 
